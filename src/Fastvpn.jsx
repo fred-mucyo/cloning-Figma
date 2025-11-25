@@ -13,7 +13,7 @@ return (
  </div>
 </div>
 
-<div className="w-160 h-90 ml-39 mt-20"><img src="/public/HugeGlobal.png"/></div>
+<div className="w-160 h-90 ml-39 mt-20"><img src="/images/HugeGlobal.png"/></div>
 
 <img src="/images/Sponsored.png" className="w-150 ml-60"/>
 
