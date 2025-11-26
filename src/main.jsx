@@ -6,6 +6,8 @@ import Navbar from './Navbar.jsx'
 import Herosection from './Herosection.jsx'
 import Plan from './Plan.jsx'
 import Fastvpn from './Fastvpn.jsx'
+import Success from './Sucess.jsx'
+import Footer from './Footer.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -14,5 +16,7 @@ createRoot(document.getElementById('root')).render(
     <Herosection/>
     <Plan/>
     <Fastvpn/>
+    <Success/>
+    <Footer/>
   </StrictMode>,
 )
