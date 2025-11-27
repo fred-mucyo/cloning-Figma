@@ -1,3 +1,4 @@
+import { Dot, ArrowRight , ArrowLeft} from 'lucide-react';
 
 function Success(){
 
@@ -37,7 +38,7 @@ pleasure when using this crazy feature.
   </div>
 
 
-  <div className="text-black font-normal mt-3">“Wow... I am very happy to use this VPN, it
+  <div className="text-black font-normal mt-3 font-['rubik']">“Wow... I am very happy to use this VPN, it
      turned out to be more than my expectations
       and so far there have been no problems.
        LaslesVPN always the best”.</div>
@@ -52,7 +53,7 @@ pleasure when using this crazy feature.
 
 
 
-<div class="flex flex-col justify-between border-3 border-red-500 w-110 h-52 p-4 rounded-2xl ">
+<div class="flex flex-col justify-between border-3 border-gray-300 w-110 h-52 p-4 rounded-2xl ">
 
   <div class="flex justify-between items-center">
   
@@ -73,12 +74,12 @@ pleasure when using this crazy feature.
   </div>
 
 
-  <div className="text-black font-normal mb-8">“I like it because I like to travel far and still can connect with high speed.”..</div>
+  <div className="text-black font-normal mb-8 font-['rubik']">“I like it because I like to travel far and still can connect with high speed.”..</div>
 </div>
 
 {/* Third card */}
 
-<div class="flex flex-col justify-between border-3 border-red-500 w-110 h-52 p-4 rounded-2xl ">
+<div class="flex flex-col justify-between border-3 border-gray-300 w-110 h-52 p-4 rounded-2xl bg-white ">
 
   <div class="flex justify-between items-center">
   
@@ -98,10 +99,25 @@ pleasure when using this crazy feature.
     </div>
   </div>
 
-  <div className="text-black font-norma py-4">“This is very unusual for my business that currently requires a virtual private network that has high security.”.</div>
+  <div className="text-black font-norma py-4 font-['rubik']">“This is very unusual for my business that currently requires a virtual private network that has high security.”.</div>
 </div>
 
  </div>
+
+
+ <div className="flex px-2 ">
+                <section className="flex items-center text-gray-600 ml-10" >
+                <Dot className="w-7 h-2 border-2 bg-red-500 rounded-2xl text-red-500"/>
+                <Dot />
+                <Dot />
+                <Dot/> 
+
+                </section>
+                <section className="ml-150 flex gap-2 ">
+                  <ArrowLeft className="w-10 h-10 border-2 rounded-3xl text-red-500 p-3"/>
+                  <ArrowRight className="w-10 h-10 rounded-3xl bg-red-500 text-white p-3"/>
+                </section>
+            </div>
     </div>
 )
 

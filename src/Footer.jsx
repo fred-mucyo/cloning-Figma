@@ -31,9 +31,9 @@ function Footer() {
 
                     <div className="flex gap-4 mt-6">
                        
-                        <img src="/images/facebook.png" alt="Facebook icon" className="w-8 h-8 cursor-pointer"/>
-                        <img src="/images/twitter.png" alt="Twitter icon" className="w-8 h-8 cursor-pointer"/>
-                        <img src="/images/ig.png" alt="Instagram icon" className="w-8 h-8 cursor-pointer"/>
+                        <img src="/images/facebook.png" alt="Facebook icon" className="w-15 h-10 cursor-pointer"/>
+                        <img src="/images/twitter.png" alt="Twitter icon" className="w-15 h-10 cursor-pointer"/>
+                        <img src="/images/ig.png" alt="Instagram icon" className="w-15 h-10 cursor-pointer"/>
                     </div>
                     <p className="text-gray-500 text-left">©2020LaslesVPN</p>
                 </div>
